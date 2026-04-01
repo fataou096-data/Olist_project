@@ -1,5 +1,7 @@
 # 📦 Analyse de la Performance Logistique et de son Impact sur l’Expérience Client (Olist)
 
+> 💡 **Projet en cours** : Ce dépôt contient les travaux actuels d'analyse de données sur le dataset Olist. Les scripts du dossier `src/` sont régulièrement mis à jour.
+
 ## 📋 Contexte Business
 
 Le Brésil, par sa dimension continentale, présente des défis logistiques majeurs pour le e-commerce. Pour une marketplace comme **Olist**, la performance logistique ne constitue pas uniquement une métrique opérationnelle : elle représente un levier déterminant de **satisfaction client, de fidélisation et de réputation de la plateforme**.
