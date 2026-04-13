@@ -10243,7 +10243,6 @@ order_id,payment_value,payment_installments,payment_type
 1a555b0344dc27a6cc184ba866597cde,310.27,1,boleto
 1a558554b7f10eba1ffdd56ce469df63,438.51,1,boleto
 1a561b1e30fd914ae3cf3f82bf41d02b,176.88,2,credit_card
-1a57108394169c0b47d8f876acc9ba2d,129.94,0,credit_card
 1a57b61de931e82f09abf18a41271ac0,88.06,1,credit_card
 1a5800523e4a42619420e13b49c522b6,164.32,1,credit_card
 1a58f35be1cae85f27119089958d5c7a,75.19,2,credit_card
@@ -45167,7 +45166,6 @@ order_id,payment_value,payment_installments,payment_type
 7449c09ba5f15012c1927e8230c8fd07,130.67,1,credit_card
 7449c171d08772e5bcbde94f39411d36,188.94,3,credit_card
 744b5f76be2964239912826181a4cf54,148.22,5,credit_card
-744bade1fcf9ff3f31d860ace076d422,58.69,0,credit_card
 744bb613bca97aa5b1e31acbe8d2215b,208.77,4,credit_card
 744c590b667776f5108a23623d7e5b91,38.75,1,credit_card
 744ce2fe884a45093b4a3df391cb16c5,57.78,1,credit_card
