@@ -44,113 +44,164 @@ Cette analyse vise à identifier les **étapes du processus de traitement des co
 
 Identifier ce seuil permet de définir des **objectifs de performance logistique (SLA)**.
 
----
 
-### 4️⃣ Relation entre le prix des produits et les délais de livraison
 
-Existe-t-il une relation entre le **prix des produits** et leur **délai de livraison** ?
+### 4️⃣ Prédiction de la satisfaction client (Classification)
 
-Les produits plus chers bénéficient-ils d’un **traitement logistique plus rapide** ?
+**Objectif**
 
----
+Construire un modèle permettant de prédire si un client laissera un avis positif ou négatif après réception de sa commande.
 
-### 5️⃣ Relation entre frais de livraison, délais de livraison et satisfaction client
+**Question métier**
 
-Existe-t-il une relation entre les **frais de livraison** et les **délais de livraison** ?
+> Quels facteurs influencent le plus la satisfaction client ?
 
-Les clients qui paient des frais de port plus élevés bénéficient-ils :
 
-- de **délais de livraison plus courts** ?
-- d’une **meilleure satisfaction client** ?
 
-Autrement dit, payer plus cher garantit-il réellement une **livraison plus rapide et une meilleure expérience client** ?
+**Applications business**
+
+- Identifier les facteurs ayant le plus d'impact sur la satisfaction.
 
 ---
 
-### 6️⃣ Impact de la catégorie de produit
+### 5️⃣ Segmentation des vendeurs (Clustering)
 
-Certaines **catégories de produits** sont-elles associées à :
+**Objectif**
 
-- des **délais de livraison plus longs**
-- une **satisfaction client plus faible** ?
+Identifier différents profils de vendeurs selon leurs performances logistiques et commerciales.
 
-Certaines catégories peuvent nécessiter des **processus logistiques plus complexes**.
+**Question métier**
+
+> Existe-t-il plusieurs profils de vendeurs présentant des comportements logistiques similaires ?
+
+
+
+**Applications business**
+
+- Identifier les vendeurs les plus performants.
+- Accompagner les vendeurs en difficulté.
+- Mettre en place des programmes de fidélisation ou de certification.
+
+---
+# 📊 Sales & Marketplace Performance Dashboard
+
+## 🎯 Outil
+
+- Power BI et Tableau
 
 ---
 
-### 7️⃣ Disparités logistiques régionales
+# 📋 Contexte Business
 
-Existe-t-il des **différences significatives de performance logistique entre les régions du Brésil**, notamment en termes :
+Pour une marketplace comme **Olist**, suivre la performance commerciale est essentiel afin de piloter la croissance, identifier les catégories les plus rentables et accompagner les vendeurs les plus performants.
 
-- de **délais de livraison**
-- de **frais de port** ?
-
-Si ces disparités existent, dans quelle mesure peuvent-elles être expliquées par la **distance géographique entre les vendeurs et les clients** ?
+Ce tableau de bord offre une vue d'ensemble des ventes, des revenus et de la contribution des différentes catégories, vendeurs et régions.
 
 ---
 
-### 8️⃣ Inefficacités logistiques structurelles
+# ❓ Questions Business
 
-Les disparités logistiques observées entre les régions s'expliquent-elles uniquement par :
+### 1. Comment évoluent les ventes et le chiffre d'affaires au fil du temps ?
 
-- la **distance entre le vendeur et le client**
-- le **poids ou le volume des produits**
+### 2. Quelles catégories de produits génèrent le plus de chiffre d'affaires ?
 
-ou existe-t-il des **inefficacités logistiques propres à certaines régions** ?
----
+### 3.  Quelles régions concentrent le plus de commandes et de revenus ?
 
-### 📊 Logique de Modélisation Statistique
 
-Afin de répondre aux différentes questions business, plusieurs méthodes statistiques sont utilisées pour analyser les relations entre les variables logistiques, économiques et géographiques.
 
-| Méthode Statistique | Variable Indépendante (IV) | Variables Dépendantes (DV) | Covariables (CV) | Objectif |
-| :--- | :--- | :--- | :--- | :--- |
-| **Régression Linéaire** | Délai de livraison | Review Score | - | Mesurer l'impact des délais de livraison sur la satisfaction client |
-| **Régression Multiple** | Pending Time, Seller Preparation Time, Shipping Time | Review Score | - | Identifier les étapes du cycle de commande qui influencent le plus la satisfaction client |
-| **ANOVA** | Groupe de retard | Review Score | - | Identifier le seuil de retard à partir duquel la satisfaction client diminue significativement |
-| **Régression Linéaire** | Prix du produit | Délai de livraison | - | Analyser si les produits plus chers bénéficient de délais de livraison différents |
-| **Régression Multiple** | Frais de livraison (`freight_value`), Délai de livraison | Review Score | - | Étudier si payer plus cher garantit une livraison plus rapide et une meilleure satisfaction |
-| **MANOVA** | Catégorie de produit | Délai de livraison, Review Score | - | Analyser l'impact de la catégorie de produit sur la performance logistique et la satisfaction client |
-| **MANOVA** | Région du client | Délai de livraison, Frais de port | - | Identifier les disparités logistiques régionales |
-| **MANCOVA** | Région du client | Délai de livraison, Review Score | Distance vendeur-client, Poids/Volume du produit | Vérifier si les disparités régionales persistent après contrôle des facteurs géographiques et physiques |
-| **Clustering (K-Means)** | Coordonnées géographiques (Zip Codes) | Délai, Retard, Frais de port | - | Identifier des clusters géographiques de performance logistique |
-
-Ces méthodes permettent d'isoler les effets des variables logistiques tout en contrôlant les facteurs pouvant biaiser l'analyse.
 
 ---
 
-# 📊 Dashboard Tableau – Outil d’aide à la décision
+# 📈 KPI
 
-Un **dashboard interactif Tableau** accompagne cette analyse afin de permettre aux **Operations Managers** d'explorer les performances logistiques et d’identifier rapidement les zones problématiques.
+- Chiffre d'affaires total
+- Nombre de commandes
+- Nombre de clients
+- Nombre de vendeurs actifs
+- Panier moyen
+- Nombre de catégories vendues
 
-### Visualisations principales
+---
 
-**Heatmap de Satisfaction**
+# 📊 Visualisations
 
-Carte du Brésil par État (`customer_state`) affichant le **score moyen de satisfaction client**.
+- KPI Cards
+- Courbe d'évolution mensuelle des ventes
+- Carte des ventes par État
+- Top 10 des catégories par chiffre d'affaires
+- Top 10 des vendeurs
+- Diagramme de Pareto des ventes
+- Treemap des catégories
+- Répartition géographique des commandes
 
-**Analyse du cycle de livraison**
+---
 
-Graphique à barres empilées montrant le **temps moyen passé dans chaque étape logistique** :
+# 🎯 Valeur métier
 
-Commande → Expédition → Livraison
+- Identifier les principaux moteurs de revenus.
+- Repérer les catégories les plus rentables.
+- Mesurer la contribution des vendeurs à la croissance.
+- Suivre l'évolution de l'activité commerciale.
+- Identifier les marchés régionaux les plus performants.
 
-**Analyse des coûts logistiques**
+# 📊 Seller Performance Dashboard
 
-Scatter plot montrant la relation entre :
+## 🎯 Outil
 
-- **poids des produits**
-- **frais de port**
+- Power BI et Tableau
 
-avec possibilité de filtrer par **catégorie de produit**.
+---
 
-**Alerting Retard**
+# 📋 Contexte Business
 
-Classement des **10 villes avec le plus fort taux de livraisons en retard**.
+Les vendeurs constituent un élément clé du succès d'une marketplace. Leur performance influence directement les ventes, la satisfaction des clients et la qualité du service.
 
-### Filtres interactifs
+Ce tableau de bord permet d'évaluer les performances individuelles des vendeurs selon plusieurs dimensions : activité commerciale, qualité de service, rapidité de livraison et satisfaction client.
 
-- Catégorie de produit  
-- Gamme de prix  
-- Méthode de paiement  
-- Région du client  
+---
+
+# ❓ Questions Business
+
+### 1. Quels vendeurs génèrent le plus de chiffre d'affaires et de commandes ?
+
+### 2. Quels vendeurs offrent la meilleure qualité de service (notes clients et délais de livraison) ?
+
+### 3. Existe-t-il une relation entre le volume des ventes et la satisfaction des clients ?
+
+### 4. Quels vendeurs présentent les taux de retard les plus élevés ?
+
+### 5. Quels vendeurs combinent les meilleures performances commerciales et opérationnelles ?
+
+---
+
+# 📈 KPI
+
+- Nombre de vendeurs actifs
+- Chiffre d'affaires moyen par vendeur
+- Nombre moyen de commandes
+- Note moyenne des vendeurs
+- Délai moyen de livraison
+- Taux de retard des commandes
+
+---
+
+# 📊 Visualisations
+
+- KPI Cards
+- Classement des vendeurs par chiffre d'affaires
+- Classement des vendeurs par note moyenne
+- Scatter Plot : chiffre d'affaires vs note moyenne
+- Scatter Plot : délai moyen vs satisfaction client
+- Distribution des délais de livraison par vendeur
+- Tableau interactif des performances des vendeurs
+- Radar Chart des meilleurs vendeurs (optionnel)
+
+---
+
+# 🎯 Valeur métier
+
+- Identifier les vendeurs les plus performants.
+- Détecter les vendeurs nécessitant un accompagnement.
+- Évaluer l'impact de la qualité de service sur les performances commerciales.
+- Aider à la mise en place d'actions de fidélisation ou d'amélioration auprès des vendeurs.
+- Faciliter les décisions stratégiques concernant les partenaires de la marketplace.
