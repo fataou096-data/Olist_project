@@ -84,124 +84,113 @@ Identifier différents profils de vendeurs selon leurs performances logistiques 
 
 ---
 # 📊 Sales & Marketplace Performance Dashboard
-
-## 🎯 Outil
-
-- Power BI et Tableau
+🎯 **Outil** : Power BI et Tableau
 
 ---
 
-# 📋 Contexte Business
+## 📋 Contexte Business
+Pour une marketplace comme Olist, suivre la performance commerciale est essentiel afin de piloter la croissance, identifier les catégories les plus rentables et accompagner les vendeurs les plus performants.
 
-Pour une marketplace comme **Olist**, suivre la performance commerciale est essentiel afin de piloter la croissance, identifier les catégories les plus rentables et accompagner les vendeurs les plus performants.
-
-Ce tableau de bord offre une vue d'ensemble des ventes, des revenus et de la contribution des différentes catégories, vendeurs et régions.
-
----
-
-# ❓ Questions Business
-
-### 1. Comment évoluent les ventes et le chiffre d'affaires au fil du temps ?
-
-### 2. Quelles catégories de produits génèrent le plus de chiffre d'affaires ?
-
-### 3.  Quelles régions concentrent le plus de commandes et de revenus ?
-
-
-
+Ce tableau de bord offre une vue d'ensemble des ventes, des revenus et de la contribution des différentes catégories, vendeurs et régions, tout en intégrant une dimension logistique et d'acquisition client pour une vision 360°.
 
 ---
 
-# 📈 KPI
-
-- Chiffre d'affaires total
-- Nombre de commandes
-- Nombre de clients
-- Nombre de vendeurs actifs
-- Panier moyen
-- Nombre de catégories vendues
+## ❓ Questions Business
+1. Comment évoluent les ventes et le chiffre d'affaires au fil du temps ?
+2. Quelles catégories de produits génèrent le plus de chiffre d'affaires ?
+3. Quelles régions concentrent le plus de commandes et de revenus ?
+4. Quel est le poids des frais de livraison dans le panier moyen et quel est leur impact sur les ventes ?
+5. Quelle est la part des nouveaux clients par rapport aux clients récurrents dans la croissance ?
 
 ---
 
-# 📊 Visualisations
-
-- KPI Cards
-- Courbe d'évolution mensuelle des ventes
-- Carte des ventes par État
-- Top 10 des catégories par chiffre d'affaires
-- Top 10 des vendeurs
-- Diagramme de Pareto des ventes
-- Treemap des catégories
-- Répartition géographique des commandes
+## 📈 Indicateurs Clés (KPI)
+- **Chiffre d'affaires total** (avec variation vs mois précédent)
+- **Nombre de commandes** (avec variation vs mois précédent)
+- **Nombre de clients uniques**
+- **Nombre de vendeurs actifs**
+- **Panier moyen**
+- **Frais de livraison moyen**
+- **Taux de clients récurrents**
 
 ---
 
-# 🎯 Valeur métier
+## 📊 Visualisations
+- **KPI Cards** : Affichage des indicateurs clés avec leurs tendances mensuelles (MoM).
+- **Courbe d'évolution mensuelle des ventes** : Suivi du CA et du volume de commandes sur 12/18 mois.
+- **Carte interactive du Brésil (Double couche)** : Taille des bulles = volume de commandes ; Couleur = panier moyen ou délai de livraison moyen. Cela remplace les doubles représentations géographiques redondantes.
+- **Top 10 des catégories par chiffre d'affaires** : Barres horizontales avec mise en avant de la part de chaque catégorie.
+- **Diagramme de Pareto des ventes** : Affiche la contribution cumulée des catégories. *(Action : survoler une barre pour afficher le % de contribution cumulé dans l'info-bulle)*.
+- **Nuage de points "Prix du produit vs Frais de livraison"** : Permet de détecter les catégories (ex : meubles) où les frais de port sont disproportionnés et pourraient freiner l'achat.
+- **Filtres interactifs** : Période (glissante), État du client, Catégorie de produit, et **Seuil de panier minimum** (curseur pour exclure les micro-commandes).
 
+---
+
+## 🎯 Valeur métier
 - Identifier les principaux moteurs de revenus.
-- Repérer les catégories les plus rentables.
+- Repérer les catégories les plus rentables et celles pénalisées par des frais de port élevés.
 - Mesurer la contribution des vendeurs à la croissance.
-- Suivre l'évolution de l'activité commerciale.
-- Identifier les marchés régionaux les plus performants.
+- Suivre l'évolution de l'activité commerciale et la fidélisation des clients (taux de récurrence).
+- Identifier les marchés régionaux les plus performants avec une vue unifiée.
+
+---
+
+---
 
 # 📊 Seller Performance Dashboard
-
-## 🎯 Outil
-
-- Power BI et Tableau
+🎯 **Outil** : Power BI et Tableau
 
 ---
 
-# 📋 Contexte Business
-
+## 📋 Contexte Business
 Les vendeurs constituent un élément clé du succès d'une marketplace. Leur performance influence directement les ventes, la satisfaction des clients et la qualité du service.
 
-Ce tableau de bord permet d'évaluer les performances individuelles des vendeurs selon plusieurs dimensions : activité commerciale, qualité de service, rapidité de livraison et satisfaction client.
+Ce tableau de bord permet d'évaluer les performances individuelles des vendeurs selon plusieurs dimensions : activité commerciale, qualité de service, rapidité de livraison et satisfaction client. Il intègre également une dimension géographique et sectorielle pour affiner les comparaisons.
 
 ---
 
-# ❓ Questions Business
-
-### 1. Quels vendeurs génèrent le plus de chiffre d'affaires et de commandes ?
-
-### 2. Quels vendeurs offrent la meilleure qualité de service (notes clients et délais de livraison) ?
-
-### 3. Existe-t-il une relation entre le volume des ventes et la satisfaction des clients ?
-
-### 4. Quels vendeurs présentent les taux de retard les plus élevés ?
-
-### 5. Quels vendeurs combinent les meilleures performances commerciales et opérationnelles ?
+## ❓ Questions Business
+1. Quels vendeurs génèrent le plus de chiffre d'affaires et de commandes ?
+2. Quels vendeurs offrent la meilleure qualité de service (notes clients et délais de livraison) ?
+3. Existe-t-il une relation entre le volume des ventes et la satisfaction des clients ?
+4. Quels vendeurs présentent les taux de retard les plus élevés ?
+5. Quels vendeurs combinent les meilleures performances commerciales et opérationnelles ?
+6. Où se situent géographiquement les meilleurs vendeurs ?
+7. Comment évolue la performance d'un vendeur spécifique dans le temps ?
 
 ---
 
-# 📈 KPI
-
-- Nombre de vendeurs actifs
-- Chiffre d'affaires moyen par vendeur
-- Nombre moyen de commandes
-- Note moyenne des vendeurs
-- Délai moyen de livraison
-- Taux de retard des commandes
+## 📈 Indicateurs Clés (KPI)
+- **Nombre de vendeurs actifs**
+- **Chiffre d'affaires moyen par vendeur**
+- **Nombre moyen de commandes par vendeur**
+- **Note moyenne des vendeurs**
+- **Taux de retard des commandes** (en %)
 
 ---
 
-# 📊 Visualisations
-
-- KPI Cards
-- Classement des vendeurs par chiffre d'affaires
-- Classement des vendeurs par note moyenne
-- Scatter Plot : chiffre d'affaires vs note moyenne
-- Scatter Plot : délai moyen vs satisfaction client
-- Distribution des délais de livraison par vendeur
-- Tableau interactif des performances des vendeurs
-- Radar Chart des meilleurs vendeurs (optionnel)
+## 📊 Visualisations
+- **KPI Cards** : Indicateurs globaux avec leurs variations mensuelles (MoM).
+- **Classement des vendeurs par chiffre d'affaires** : Top 10 avec mise en avant des écarts.
+- **Classement des vendeurs par note moyenne** : Top 10 des meilleurs services clients.
+- **Scatter Plot : Chiffre d'affaires vs Note moyenne** : *(Coloré par les clusters issus du modèle de segmentation Python)* pour faire le pont entre le Machine Learning et la dataviz.
+- **Tableau interactif des performances** : Contient des colonnes enrichies (Catégorie principale du vendeur, Taux de récurrence client) avec un système de **Drill-through** : cliquer sur un vendeur ouvre une page dédiée à son évolution (CA, notes, retards) sur les 6 derniers mois.
+- **Mini-carte des vendeurs** : Visualisation géographique pour repérer si les vendeurs Top sont concentrés dans certaines régions (ex: São Paulo).
+- **Radar Chart** : Comparaison du Top 5 des vendeurs sur 5 axes (Volume, Note, Délai, Prix compétitif, Taux de retard).
+- **Filtres interactifs** : Période, État, Catégorie principale du vendeur (pour comparer des vendeurs d'un même secteur).
 
 ---
 
-# 🎯 Valeur métier
-
+## 🎯 Valeur métier
 - Identifier les vendeurs les plus performants.
-- Détecter les vendeurs nécessitant un accompagnement.
+- Détecter les vendeurs nécessitant un accompagnement (via la visualisation des clusters).
 - Évaluer l'impact de la qualité de service sur les performances commerciales.
 - Aider à la mise en place d'actions de fidélisation ou d'amélioration auprès des vendeurs.
-- Faciliter les décisions stratégiques concernant les partenaires de la marketplace.
+- Faciliter les décisions stratégiques concernant les partenaires de la marketplace (géolocalisation, spécialisation).
+- Suivre dans le temps les performances individuelles pour anticiper les chutes de régime.
+
+---
+
+## 🔗 Interactivité entre les dashboards (Valeur ajoutée)
+- Un **filtre croisé** est mis en place : en cliquant sur une catégorie dans le *Top 10* du Dashboard 1, le Dashboard 2 se met automatiquement à jour pour n'afficher que les vendeurs de cette catégorie.
+- Une **segmentation RFM** (Récence, Fréquence, Montant) est intégrée au Dashboard 2 pour classer les vendeurs en "Champions", "Fidèles", "En danger" et "Perdus", facilitant ainsi la prise de décision commerciale.
