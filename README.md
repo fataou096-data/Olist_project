@@ -187,9 +187,3 @@ Ce tableau de bord permet d'évaluer les performances individuelles des vendeurs
 - Aider à la mise en place d'actions de fidélisation ou d'amélioration auprès des vendeurs.
 - Faciliter les décisions stratégiques concernant les partenaires de la marketplace (géolocalisation, spécialisation).
 - Suivre dans le temps les performances individuelles pour anticiper les chutes de régime.
-
----
-
-## 🔗 Interactivité entre les dashboards (Valeur ajoutée)
-- Un **filtre croisé** est mis en place : en cliquant sur une catégorie dans le *Top 10* du Dashboard 1, le Dashboard 2 se met automatiquement à jour pour n'afficher que les vendeurs de cette catégorie.
-- Une **segmentation RFM** (Récence, Fréquence, Montant) est intégrée au Dashboard 2 pour classer les vendeurs en "Champions", "Fidèles", "En danger" et "Perdus", facilitant ainsi la prise de décision commerciale.
