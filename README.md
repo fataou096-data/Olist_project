@@ -1,6 +1,5 @@
 # 📦 Analyse de la Performance Logistique et de son Impact sur l’Expérience Client (Olist)
 
-> 💡 **Projet en cours** : Ce dépôt contient les travaux actuels d'analyse de données sur le dataset Olist. Les scripts du dossier `src/` sont régulièrement mis à jour.
 
 ## 📋 Contexte Business
 
